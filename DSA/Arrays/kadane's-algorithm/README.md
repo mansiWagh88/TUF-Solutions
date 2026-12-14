@@ -1,4 +1,4 @@
-# [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm?source=strivers-180-master-dsa-patterns&category=linear-scan&solution=optimal)
+# [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm?source=strivers-180-master-dsa-patterns&category=linear-scan&solution=follow-up)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 

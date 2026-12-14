@@ -37,7 +37,7 @@
 | 0019 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [JAVA](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-03` |
 | 0020 | [Generate Binary Strings Without Consecutive 1s](./DSA/Recursion/generate-binary-strings-without-consecutive-1s) | [JAVA](./DSA/Recursion/generate-binary-strings-without-consecutive-1s/solution.java) | 🟡 Medium | `Recursion` | `2026-10-07` |
 | 0021 | [Generate Parentheses](./DSA/Recursion/generate-parentheses) | [JAVA](./DSA/Recursion/generate-parentheses/solution.java) | ⚪ Unspecified | `Recursion` | `2026-10-02` |
-| 0022 | [Kadane's Algorithm](./DSA/Arrays/kadane's-algorithm) | [Solution-2](./DSA/Arrays/kadane's-algorithm/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-14` |
+| 0022 | [Kadane's Algorithm](./DSA/Arrays/kadane's-algorithm) | [Solution-2](./DSA/Arrays/kadane's-algorithm/Solution-2.java) [Solution-3](./DSA/Arrays/kadane's-algorithm/Solution-3.java) | 🟡 Medium | `Arrays` | `2026-12-14` |
 | 0023 | [Koko eating bananas](./DSA/Binary-Search/koko-eating-bananas) | [JAVA](./DSA/Binary-Search/koko-eating-bananas/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-08` |
 | 0024 | [Kth element of 2 sorted arrays](./DSA/Binary-Search/kth-element-of-2-sorted-arrays) | [JAVA](./DSA/Binary-Search/kth-element-of-2-sorted-arrays/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-25` |
 | 0025 | [Kth Missing Positive Number](./DSA/General/kth-missing-positive-number) | [JAVA](./DSA/General/kth-missing-positive-number/solution.java) | 🟡 Medium | `General` | `2026-09-12` |
