@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **52** | 14 | 31 | 7 | `2026-12-15` |
+| **53** | 14 | 32 | 7 | `2026-12-16` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (54)
+### DSA (55)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -66,10 +66,11 @@
 | 0048 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [JAVA](./DSA/Binary-Search/search-x-in-sorted-array/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-01` |
 | 0049 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [JAVA](./DSA/Arrays/second-largest-element/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
 | 0050 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [JAVA](./DSA/Binary-Search/single-element-in-sorted-array/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-07` |
-| 0051 | [309. Split array - largest sum](./DSA/Arrays/split-array---largest-sum) | [JAVA](./DSA/Arrays/split-array---largest-sum/solution.java) | 🔴 Hard | `Arrays` | `2026-09-23` |
-| 0052 | [Two Sum](./DSA/Hashing/two-sum) | [Solution-2](./DSA/Hashing/two-sum/Solution-2.java) | 🟢 Easy | `Hashing` | `2026-12-15` |
-| 0053 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [JAVA](./DSA/Arrays/union-of-two-sorted-arrays/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
-| 0054 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [JAVA](./DSA/Binary-Search/upper-bound/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
+| 0051 | [Sort An Array Of 0's 1's And 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [Solution-2](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
+| 0052 | [309. Split array - largest sum](./DSA/Arrays/split-array---largest-sum) | [JAVA](./DSA/Arrays/split-array---largest-sum/solution.java) | 🔴 Hard | `Arrays` | `2026-09-23` |
+| 0053 | [Two Sum](./DSA/Hashing/two-sum) | [Solution-2](./DSA/Hashing/two-sum/Solution-2.java) | 🟢 Easy | `Hashing` | `2026-12-15` |
+| 0054 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [JAVA](./DSA/Arrays/union-of-two-sorted-arrays/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
+| 0055 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [JAVA](./DSA/Binary-Search/upper-bound/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
 
 ---
 
