@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **60** | 14 | 35 | 11 | `2026-12-22` |
+| **61** | 14 | 36 | 11 | `2026-12-22` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (62)
+### DSA (63)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -48,36 +48,37 @@
 | 0030 | [Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [JAVA](./DSA/Arrays/left-rotate-array-by-one/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
 | 0031 | [Linear Search](./DSA/Arrays/linear-search) | [JAVA](./DSA/Arrays/linear-search/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
 | 0032 | [Longest Consecutive Sequence in an Array](./DSA/Hashing/longest-consecutive-sequence-in-an-array) | [Solution-2](./DSA/Hashing/longest-consecutive-sequence-in-an-array/Solution-2.java) | 🟡 Medium | `Hashing` | `2026-12-15` |
-| 0033 | [Lower Bound](./DSA/Binary-Search/lower-bound) | [JAVA](./DSA/Binary-Search/lower-bound/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
-| 0034 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [Solution-2](./DSA/Arrays/majority-element-i/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-04` |
-| 0035 | [Majority Element-II](./DSA/Arrays/majority-element-ii) | [Solution-2](./DSA/Arrays/majority-element-ii/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-14` |
-| 0036 | [Matrix Median](./DSA/Binary-Search/matrix-median) | [JAVA](./DSA/Binary-Search/matrix-median/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-30` |
-| 0037 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [Solution-2](./DSA/Arrays/maximum-product-subarray-in-an-array/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-14` |
-| 0038 | [Median of 2 sorted arrays](./DSA/Binary-Search/median-of-2-sorted-arrays) | [JAVA](./DSA/Binary-Search/median-of-2-sorted-arrays/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-23` |
-| 0039 | [Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [Solution-2](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-19` |
-| 0040 | [Minimize Max Distance to Gas Station](./DSA/Binary-Search/minimise-max-distance-to-gas-stations) | [JAVA](./DSA/Binary-Search/minimise-max-distance-to-gas-stations/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-26` |
-| 0041 | [Minimum days to make M bouquets](./DSA/Binary-Search/minimum-days-to-make-m-bouquets) | [JAVA](./DSA/Binary-Search/minimum-days-to-make-m-bouquets/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-09` |
-| 0042 | [Next Permutation](./DSA/Arrays/next-permutation) | [Solution-2](./DSA/Arrays/next-permutation/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-17` |
-| 0043 | [Painter's Partition](./DSA/Binary-Search/painters-partition) | [JAVA](./DSA/Binary-Search/painters-partition/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-23` |
-| 0044 | [Pow(x,n)](./DSA/Recursion/pow%28x%252cn%29) | [JAVA](./DSA/Recursion/pow%28x%252cn%29/solution.java) | 🟡 Medium | `Recursion` | `2026-10-02` |
-| 0045 | [Pow(x,n)](./DSA/Recursion/pow%28x%2Cn%29) | [JAVA](./DSA/Recursion/pow%28x%2Cn%29/solution.java) | 🟡 Medium | `Recursion` | `2026-10-02` |
-| 0046 | [Power Set](./DSA/Recursion/power-set) | [JAVA](./DSA/Recursion/power-set/solution.java) | ⚪ Unspecified | `Recursion` | `2026-10-03` |
-| 0047 | [Reverse a Stack](./DSA/Recursion/reverse-a-stack) | [JAVA](./DSA/Recursion/reverse-a-stack/solution.java) | 🟡 Medium | `Recursion` | `2026-10-04` |
-| 0048 | [Reverse Pairs](./DSA/Arrays/reverse-pairs) | [Solution-2](./DSA/Arrays/reverse-pairs/Solution-2.java) | 🔴 Hard | `Arrays` | `2026-12-22` |
-| 0049 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [JAVA](./DSA/Binary-Search/search-in-2d-matrix-ii/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-28` |
-| 0050 | [Search in a 2D Matrix](./DSA/Binary-Search/search-in-a-2d-matrix) | [JAVA](./DSA/Binary-Search/search-in-a-2d-matrix/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-28` |
-| 0051 | [Search in rotated sorted array-I](./DSA/Binary-Search/search-in-rotated-sorted-array-i) | [JAVA](./DSA/Binary-Search/search-in-rotated-sorted-array-i/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-04` |
-| 0052 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-ii) | [JAVA](./DSA/Binary-Search/search-in-rotated-sorted-array-ii/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-05` |
-| 0053 | [Search insert position](./DSA/Binary-Search/search-insert-position) | [JAVA](./DSA/Binary-Search/search-insert-position/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
-| 0054 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [JAVA](./DSA/Binary-Search/search-x-in-sorted-array/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-01` |
-| 0055 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [JAVA](./DSA/Arrays/second-largest-element/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
-| 0056 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [JAVA](./DSA/Binary-Search/single-element-in-sorted-array/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-07` |
-| 0057 | [Sort An Array Of 0's 1's And 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [Solution-2](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
-| 0058 | [309. Split array - largest sum](./DSA/Arrays/split-array---largest-sum) | [JAVA](./DSA/Arrays/split-array---largest-sum/solution.java) | 🔴 Hard | `Arrays` | `2026-09-23` |
-| 0059 | [Trapping Rainwater](./DSA/Arrays/trapping-rainwater) | [JAVA](./DSA/Arrays/trapping-rainwater/solution.java) | 🔴 Hard | `Arrays` | `2026-12-21` |
-| 0060 | [Two Sum](./DSA/Hashing/two-sum) | [Solution-2](./DSA/Hashing/two-sum/Solution-2.java) | 🟢 Easy | `Hashing` | `2026-12-15` |
-| 0061 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [JAVA](./DSA/Arrays/union-of-two-sorted-arrays/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
-| 0062 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [JAVA](./DSA/Binary-Search/upper-bound/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
+| 0033 | [Longest subarray with sum K](./DSA/Hashing/longest-subarray-with-sum-k) | [Solution-2](./DSA/Hashing/longest-subarray-with-sum-k/Solution-2.java) | 🟡 Medium | `Hashing` | `2026-12-22` |
+| 0034 | [Lower Bound](./DSA/Binary-Search/lower-bound) | [JAVA](./DSA/Binary-Search/lower-bound/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
+| 0035 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [Solution-2](./DSA/Arrays/majority-element-i/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-04` |
+| 0036 | [Majority Element-II](./DSA/Arrays/majority-element-ii) | [Solution-2](./DSA/Arrays/majority-element-ii/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-14` |
+| 0037 | [Matrix Median](./DSA/Binary-Search/matrix-median) | [JAVA](./DSA/Binary-Search/matrix-median/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-30` |
+| 0038 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [Solution-2](./DSA/Arrays/maximum-product-subarray-in-an-array/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-14` |
+| 0039 | [Median of 2 sorted arrays](./DSA/Binary-Search/median-of-2-sorted-arrays) | [JAVA](./DSA/Binary-Search/median-of-2-sorted-arrays/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-23` |
+| 0040 | [Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [Solution-2](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-19` |
+| 0041 | [Minimize Max Distance to Gas Station](./DSA/Binary-Search/minimise-max-distance-to-gas-stations) | [JAVA](./DSA/Binary-Search/minimise-max-distance-to-gas-stations/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-26` |
+| 0042 | [Minimum days to make M bouquets](./DSA/Binary-Search/minimum-days-to-make-m-bouquets) | [JAVA](./DSA/Binary-Search/minimum-days-to-make-m-bouquets/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-09` |
+| 0043 | [Next Permutation](./DSA/Arrays/next-permutation) | [Solution-2](./DSA/Arrays/next-permutation/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-17` |
+| 0044 | [Painter's Partition](./DSA/Binary-Search/painters-partition) | [JAVA](./DSA/Binary-Search/painters-partition/solution.java) | 🔴 Hard | `Binary-Search` | `2026-09-23` |
+| 0045 | [Pow(x,n)](./DSA/Recursion/pow%28x%252cn%29) | [JAVA](./DSA/Recursion/pow%28x%252cn%29/solution.java) | 🟡 Medium | `Recursion` | `2026-10-02` |
+| 0046 | [Pow(x,n)](./DSA/Recursion/pow%28x%2Cn%29) | [JAVA](./DSA/Recursion/pow%28x%2Cn%29/solution.java) | 🟡 Medium | `Recursion` | `2026-10-02` |
+| 0047 | [Power Set](./DSA/Recursion/power-set) | [JAVA](./DSA/Recursion/power-set/solution.java) | ⚪ Unspecified | `Recursion` | `2026-10-03` |
+| 0048 | [Reverse a Stack](./DSA/Recursion/reverse-a-stack) | [JAVA](./DSA/Recursion/reverse-a-stack/solution.java) | 🟡 Medium | `Recursion` | `2026-10-04` |
+| 0049 | [Reverse Pairs](./DSA/Arrays/reverse-pairs) | [Solution-2](./DSA/Arrays/reverse-pairs/Solution-2.java) | 🔴 Hard | `Arrays` | `2026-12-22` |
+| 0050 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [JAVA](./DSA/Binary-Search/search-in-2d-matrix-ii/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-28` |
+| 0051 | [Search in a 2D Matrix](./DSA/Binary-Search/search-in-a-2d-matrix) | [JAVA](./DSA/Binary-Search/search-in-a-2d-matrix/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-28` |
+| 0052 | [Search in rotated sorted array-I](./DSA/Binary-Search/search-in-rotated-sorted-array-i) | [JAVA](./DSA/Binary-Search/search-in-rotated-sorted-array-i/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-04` |
+| 0053 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-ii) | [JAVA](./DSA/Binary-Search/search-in-rotated-sorted-array-ii/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-05` |
+| 0054 | [Search insert position](./DSA/Binary-Search/search-insert-position) | [JAVA](./DSA/Binary-Search/search-insert-position/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
+| 0055 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [JAVA](./DSA/Binary-Search/search-x-in-sorted-array/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-01` |
+| 0056 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [JAVA](./DSA/Arrays/second-largest-element/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
+| 0057 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [JAVA](./DSA/Binary-Search/single-element-in-sorted-array/solution.java) | 🟡 Medium | `Binary-Search` | `2026-09-07` |
+| 0058 | [Sort An Array Of 0's 1's And 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [Solution-2](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
+| 0059 | [309. Split array - largest sum](./DSA/Arrays/split-array---largest-sum) | [JAVA](./DSA/Arrays/split-array---largest-sum/solution.java) | 🔴 Hard | `Arrays` | `2026-09-23` |
+| 0060 | [Trapping Rainwater](./DSA/Arrays/trapping-rainwater) | [JAVA](./DSA/Arrays/trapping-rainwater/solution.java) | 🔴 Hard | `Arrays` | `2026-12-21` |
+| 0061 | [Two Sum](./DSA/Hashing/two-sum) | [Solution-2](./DSA/Hashing/two-sum/Solution-2.java) | 🟢 Easy | `Hashing` | `2026-12-15` |
+| 0062 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [JAVA](./DSA/Arrays/union-of-two-sorted-arrays/solution.java) | 🟢 Easy | `Arrays` | `2026-09-01` |
+| 0063 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [JAVA](./DSA/Binary-Search/upper-bound/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-02` |
 
 ---
 
